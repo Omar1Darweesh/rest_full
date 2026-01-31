@@ -1,0 +1,39 @@
+﻿# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Node.js Backend
+**/node_modules/
+**/package-lock.json
+
+# Android
+*.iml
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# iOS
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+**/Pods/
+**/DerivedData/
+xcuserdata/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
